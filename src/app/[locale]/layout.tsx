@@ -1,9 +1,10 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google";
-import { cn } from "@/shared/lib/utils";
-import { getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale, Locale, NextIntlClientProvider } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Geist, Geist_Mono, Inter } from "next/font/google";
 import { redirect } from "next/navigation";
+
 import { routing } from "@/shared/i18n/routing";
+import { cn } from "@/shared/lib/utils";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 

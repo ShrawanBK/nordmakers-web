@@ -1,13 +1,15 @@
-import { LocaleSwitcher } from "@/features/locale-switch";
-import {
-  Alert,
-  AlertTitle,
-  AlertDescription,
-} from "@/shared/components/shadcn-ui/alert";
-import { Button } from "@/shared/components/shadcn-ui/button";
 import { ArrowRightIcon } from "lucide-react";
 import { setRequestLocale } from "next-intl/server";
 import Image from "next/image";
+
+import { LocaleSwitcher } from "@/features/locale-switch";
+
+import {
+  Alert,
+  AlertDescription,
+  AlertTitle,
+} from "@/shared/components/shadcn-ui/alert";
+import { Button } from "@/shared/components/shadcn-ui/button";
 
 interface Props {
   params: Promise<{ locale: string }>;

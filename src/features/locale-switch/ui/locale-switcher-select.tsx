@@ -1,9 +1,10 @@
 "use client";
 
-import { useParams } from "next/navigation";
-import { usePathname, useRouter } from "@/shared/i18n/navigation";
 import { Locale } from "next-intl";
+import { useParams } from "next/navigation";
 import { ChangeEvent, ReactNode, useTransition } from "react";
+
+import { usePathname, useRouter } from "@/shared/i18n/navigation";
 import { cn } from "@/shared/lib/utils";
 
 type Props = {
