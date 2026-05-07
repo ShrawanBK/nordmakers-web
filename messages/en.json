@@ -1,0 +1,14 @@
+{
+  "LocaleLayout": {
+    "title": "Nordmakers in English",
+    "description": "Nordic stories. Global stage."
+  },
+  "LocaleSwitcher": {
+    "label": "Change language",
+    "locale": "{locale, select, fi {Finnish} en {English} other {Unknown}}"
+  },
+  "locales": {
+    "english": "English",
+    "finnish": "Finnish"
+  }
+}
