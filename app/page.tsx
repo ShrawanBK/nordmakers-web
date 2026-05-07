@@ -1,3 +1,10 @@
+import {
+  Alert,
+  AlertTitle,
+  AlertDescription,
+} from "@/shared/components/shadcn-ui/alert";
+import { Button } from "@/shared/components/shadcn-ui/button";
+import { ArrowRightIcon } from "lucide-react";
 import Image from "next/image";
 
 export default function Home() {
@@ -10,6 +17,7 @@ export default function Home() {
           width={100}
           height={20}
           priority
+          className="animate-ping"
         />
         <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
           <h1 className="max-w-xs text-sm font-semibold tracking-widest text-black uppercase dark:text-zinc-50">
@@ -23,14 +31,17 @@ export default function Home() {
             shaping the Nordic north — told in English, for the world.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="#"
-            rel="noopener noreferrer"
-          >
+        <Alert className="max-w-md my-4 animate-pulse">
+          <AlertTitle>Nordic founders already speak English.</AlertTitle>
+          <AlertDescription>
+            Nobody is amplifying their story — until now.
+          </AlertDescription>
+        </Alert>
+        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row animate-bounce">
+          <Button size="lg">
             Get Featured
-          </a>
+            <ArrowRightIcon />
+          </Button>
         </div>
       </main>
     </div>
